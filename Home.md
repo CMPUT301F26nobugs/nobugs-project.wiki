@@ -1,4 +1,5 @@
-Welcome to the nobugs-project wiki!
+# Welcome to the nobugs-project wiki!
+
 ## Project Part 1:
 ## Project Part 2 Deliverables: 
 - [Product Backlog](Product-Backlog)
