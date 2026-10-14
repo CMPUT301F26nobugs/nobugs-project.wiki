@@ -56,7 +56,12 @@
 **Reservations**
 | Responsibilities | Collaborators |
 | --- | --- |
-| | |
+| Create and maintain reservations | Entrant Profile |
+| Store reservations | Campsite |
+| Retrieve active reservations | Lottery Entry |
+| Retrieve past reservations | Notification |
+| Cancel reservations | CSV Export |
+| Give reservation cancellation confirmation | |
 
 **Rating**
 | Responsibilities | Collaborators |
