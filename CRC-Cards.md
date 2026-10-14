@@ -1,3 +1,4 @@
+# Admin
 **ImageDB**
 | Responsibilities | Collaborators | 
 | --- | --- |
@@ -11,3 +12,24 @@
 | Connects to Firestore Database | ImageDB |
 
 # Entrant
+**Campsite Search**
+
+**Campsite**
+
+**Profile**
+
+**Waiting List**
+
+**Notification**
+
+**Reservations**
+
+**Rating**
+
+**Policy/Guidelines**
+
+**CSV Export**
+
+**QR Code Scanner**
+
+**Lottery Entry**
