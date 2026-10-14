@@ -21,6 +21,7 @@
 | Display filtered list of campsites | |
 | Display campsite summary info for each result | |
 
+
 **Campsite**
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -28,6 +29,7 @@
 | Provide campsite details | Reservation |
 | Provide max occupancy and location | Waiting List |
 | Maintain list of ratings | Rating |
+
 
 **Profile**
 | Responsibilities | Collaborators |
@@ -38,12 +40,14 @@
 | Store entrant information | Notification |
 | Store notification preferences | |
 
+
 **Waiting List**
 | Responsibilities | Collaborators |
 | --- | --- |
 | Add/Remove entrant | Lottery Entry |
 | Determine whether a lottery is active | Profile |
 | Manage waiting list | Campsite |
+
 
 **Notification**
 | Responsibilities | Collaborators |
@@ -52,6 +56,7 @@
 | Notify entrant of reservation confirmation | Lottery Entry |
 | Notify entrant of cancellation confirmation | Reservation |
 | Know who has opted-out of receiving notifications | |
+
 
 **Reservations**
 | Responsibilities | Collaborators |
@@ -63,6 +68,7 @@
 | Cancel reservations | CSV Export |
 | Give reservation cancellation confirmation | |
 
+
 **Rating**
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -70,11 +76,13 @@
 | Given to campsites | Campsite |
 | Hold entrant opinions idea of campsite quality | |
 
+
 **Policy/Guidelines**
 | Responsibilities | Collaborators |
 | --- | --- |
 | Retrieve policy and guidelines | |
 | Display policy and guidelines | |
+
 
 **CSV Export**
 | Responsibilities | Collaborators |
@@ -84,12 +92,14 @@
 | Format data for CSV files | |
 | Provide formatted files for download | |
 
+
 **QR Code Scanner**
 | Responsibilities | Collaborators |
 | --- | --- |
 | Scan QR codes | Campsite |
 | Extract campsite id/link from QR codes | Campsite search |
 | Open corresponding campsite details | |
+
 
 **Lottery Entry**
 | Responsibilities | Collaborators |
@@ -99,5 +109,6 @@
 | Provide reservation options to winner | Campsite |
 | Allow winner to select campsite and dates | Reservation |
 | Allow winner to decline reservation | Notification |
+
 
 # Owner
