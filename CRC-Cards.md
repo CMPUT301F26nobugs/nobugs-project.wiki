@@ -17,25 +17,43 @@
 | --- | --- |
 
 **Campsite**
-| Responsibilities | Collaborators | 
+| Responsibilities | Collaborators |
 | --- | --- |
 
 **Profile**
+| Responsibilities | Collaborators |
+| --- | --- |
 
 **Waiting List**
+| Responsibilities | Collaborators |
+| --- | --- |
 
 **Notification**
+| Responsibilities | Collaborators |
+| --- | --- |
 
 **Reservations**
+| Responsibilities | Collaborators |
+| --- | --- |
 
 **Rating**
+| Responsibilities | Collaborators |
+| --- | --- |
 
 **Policy/Guidelines**
+| Responsibilities | Collaborators |
+| --- | --- |
 
 **CSV Export**
+| Responsibilities | Collaborators |
+| --- | --- |
 
 **QR Code Scanner**
+| Responsibilities | Collaborators |
+| --- | --- |
 
 **Lottery Entry**
+| Responsibilities | Collaborators |
+| --- | --- |
 
 # Owner
