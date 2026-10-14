@@ -79,16 +79,25 @@
 **CSV Export**
 | Responsibilities | Collaborators |
 | --- | --- |
-| | |
+| Generate reservation CSV files | Reservation |
+| Generate cancellation CSV files | Profile |
+| Format data for CSV files | |
+| Provide formatted files for download | |
 
 **QR Code Scanner**
 | Responsibilities | Collaborators |
 | --- | --- |
-| | |
+| Scan QR codes | Campsite |
+| Extract campsite id/link from QR codes | Campsite search |
+| Open corresponding campsite details | |
 
 **Lottery Entry**
 | Responsibilities | Collaborators |
 | --- | --- |
-| | |
+| Record participation | Profile |
+| Assign reservation | Waiting List |
+| Provide reservation options to winner | Campsite |
+| Allow winner to select campsite and dates | Reservation |
+| Allow winner to decline reservation | Notification |
 
 # Owner
