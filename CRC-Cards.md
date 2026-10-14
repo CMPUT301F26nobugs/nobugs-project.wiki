@@ -1,22 +1,24 @@
 # Admin
 **ImageDB**
-| Responsibilities | Collaborators | 
+| Responsibilities | Collaborators |
 | --- | --- |
 | Adds an image to the Firebase database | ImageDBConnector |
 | Edit/Delete images in the Firebase Firestore database.  | |
 | Get image from Firestore database | |
 
 **ImageDBConnecter**
-| Responsibilities | Collaborators | 
+| Responsibilities | Collaborators |
 | --- | --- |
 | Connects to Firestore Database | ImageDB |
 
 # Entrant
 **Campsite Search**
 | Responsibilities | Collaborators |
+| --- | --- |
 
 **Campsite**
-| Responsibilities | Collaborators |
+| Responsibilities | Collaborators | 
+| --- | --- |
 
 **Profile**
 
