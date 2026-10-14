@@ -13,8 +13,10 @@
 
 # Entrant
 **Campsite Search**
+| Responsibilities | Collaborators |
 
 **Campsite**
+| Responsibilities | Collaborators |
 
 **Profile**
 
@@ -33,3 +35,5 @@
 **QR Code Scanner**
 
 **Lottery Entry**
+
+# Owner
