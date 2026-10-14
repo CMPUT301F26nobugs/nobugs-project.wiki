@@ -66,12 +66,15 @@
 **Rating**
 | Responsibilities | Collaborators |
 | --- | --- |
-| | |
+| Be viewed | Entrant |
+| Given to campsites | Campsite |
+| Hold entrant opinions idea of campsite quality | |
 
 **Policy/Guidelines**
 | Responsibilities | Collaborators |
 | --- | --- |
-| | |
+| Retrieve policy and guidelines | |
+| Display policy and guidelines | |
 
 **CSV Export**
 | Responsibilities | Collaborators |
