@@ -48,7 +48,10 @@
 **Notification**
 | Responsibilities | Collaborators |
 | --- | --- |
-| | |
+| Notify entrant of result | Profile |
+| Notify entrant of reservation confirmation | Lottery Entry |
+| Notify entrant of cancellation confirmation | Reservation |
+| Know who has opted-out of receiving notifications | |
 
 **Reservations**
 | Responsibilities | Collaborators |
