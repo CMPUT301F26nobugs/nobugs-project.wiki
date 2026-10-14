@@ -41,7 +41,9 @@
 **Waiting List**
 | Responsibilities | Collaborators |
 | --- | --- |
-| | |
+| Add/Remove entrant | Lottery Entry |
+| Determine whether a lottery is active | Profile |
+| Manage waiting list | Campsite |
 
 **Notification**
 | Responsibilities | Collaborators |
