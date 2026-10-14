@@ -13,8 +13,7 @@
 | | |
 
 # Entrant
-**Campsite Search**
-| search |
+### Campsite Search
 | Responsibilities | Collaborators |
 | --- | --- |
 | Search for campsite | Campsite |
