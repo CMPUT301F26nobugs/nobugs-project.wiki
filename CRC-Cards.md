@@ -19,7 +19,7 @@
 | Search for campsite | Campsite |
 | Filter campsites based on their attributes | * Campsite List * |
 | Display filtered list of campsites | |
-| Display campsite summary info for each result | |. 
+| Display campsite summary info for each result | |  
 
 **Campsite**
 | Responsibilities | Collaborators |
