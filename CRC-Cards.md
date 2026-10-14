@@ -32,7 +32,11 @@
 **Profile**
 | Responsibilities | Collaborators |
 | --- | --- |
-| | |
+| Update personal information | Lottery Entry |
+| Delete profile | Waiting List |
+| Identify by device | Reservation |
+| Store entrant information | Notification |
+| Store notification preferences | |
 
 **Waiting List**
 | Responsibilities | Collaborators |
