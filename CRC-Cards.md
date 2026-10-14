@@ -9,3 +9,5 @@
 | Responsibilities | Collaborators | 
 | --- | --- |
 | Connects to Firestore Database | ImageDB |
+
+# Entrant
