@@ -5,13 +5,13 @@
 <img width="391" height="219" alt="Screenshot 2026-10-18 at 5 16 39 PM" src="https://github.com/user-attachments/assets/9f5fb153-bc69-4ea3-b156-271695505dd3" />
 
 # Campsite Search
-<img width="390" height="120" alt="Screenshot 2026-10-18 at 5 16 50 PM" src="https://github.com/user-attachments/assets/05ac1e04-ad3d-4888-b242-548d05aeeddc" />
+<img width="388" height="114" alt="Screenshot 2026-10-18 at 5 38 11 PM" src="https://github.com/user-attachments/assets/6a85689a-d698-462f-8e0a-2ce3a1849f9d" />
 
 # Profile
 <img width="386" height="207" alt="Screenshot 2026-10-18 at 5 16 58 PM" src="https://github.com/user-attachments/assets/6bace5aa-3925-4e25-b3c0-2c6a9bdf3237" />
 
 # Waiting List
-<img width="382" height="170" alt="Screenshot 2026-10-18 at 5 17 07 PM" src="https://github.com/user-attachments/assets/fba7673c-c109-47db-a426-67ddc191baca" />
+<img width="393" height="164" alt="Screenshot 2026-10-18 at 5 38 24 PM" src="https://github.com/user-attachments/assets/066d0277-0cf4-4b23-805d-bd4b7f2345d0" />
 
 # Notification
 <img width="384" height="188" alt="Screenshot 2026-10-18 at 5 17 16 PM" src="https://github.com/user-attachments/assets/7dc8d3dc-7ba7-4920-a7ce-f0f630cbbff7" />
@@ -26,19 +26,19 @@
 <img width="393" height="97" alt="Screenshot 2026-10-18 at 5 17 37 PM" src="https://github.com/user-attachments/assets/1a117e37-c43c-4002-a228-5cf9b155593b" />
 
 # CSV Export
-<img width="393" height="185" alt="Screenshot 2026-10-18 at 5 17 43 PM" src="https://github.com/user-attachments/assets/62a102ac-128f-4336-8e3b-330cf787ed8a" />
+<img width="393" height="177" alt="Screenshot 2026-10-18 at 5 38 58 PM" src="https://github.com/user-attachments/assets/533b3db2-4869-4931-b50e-3c4dd1fc3fab" />
 
 # QR code
-<img width="387" height="121" alt="Screenshot 2026-10-18 at 5 17 48 PM" src="https://github.com/user-attachments/assets/c497722f-7a49-4ef4-8767-352feb6555ef" />
+<img width="390" height="116" alt="Screenshot 2026-10-18 at 5 39 08 PM" src="https://github.com/user-attachments/assets/39c86eee-cefd-4b21-ade7-b403729d2068" />
 
 # Lottery Entry
-<img width="385" height="219" alt="Screenshot 2026-10-18 at 5 17 55 PM" src="https://github.com/user-attachments/assets/36a104f6-348e-43ec-8549-7925348dd2f8" />
+<img width="388" height="219" alt="Screenshot 2026-10-18 at 5 39 17 PM" src="https://github.com/user-attachments/assets/d109cf41-8a7d-4da7-80af-837814bd7082" />
 
 # Image
 <img width="382" height="118" alt="Screenshot 2026-10-18 at 5 19 59 PM" src="https://github.com/user-attachments/assets/c5a7eed6-573f-4499-b575-8e43e5c3da30" />
 
 # Campsite Owner
-<img width="383" height="328" alt="Screenshot 2026-10-18 at 5 18 10 PM" src="https://github.com/user-attachments/assets/0cfaab3d-2cd7-4399-8013-c4786d7fffb2" />
+<img width="386" height="328" alt="Screenshot 2026-10-18 at 5 39 31 PM" src="https://github.com/user-attachments/assets/e5b75ace-147d-434c-ab0c-1b6804cdd8e8" />
 
 # Lottery
 <img width="381" height="160" alt="Screenshot 2026-10-18 at 5 18 16 PM" src="https://github.com/user-attachments/assets/048a48e7-6724-4f4d-a9d8-4d536a8bc509" />
