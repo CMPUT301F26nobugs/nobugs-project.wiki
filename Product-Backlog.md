@@ -3,7 +3,7 @@ This page contains all of the user stories, categorized by actors, and each sort
 We assigned each user story a risk level from low, medium or high. Story points are assigned based on a scale from 1-7 based on an *please fill*
 
 
-**Admin**
+# Admin
 | User Story Code | User Story Description | Risk Level | Story Points |
 | --- | --- | --- | --- |
 | US 03.01.01 | As an admin, I want to remove registered campsites. | High | 5 |
@@ -18,7 +18,7 @@ We assigned each user story a risk level from low, medium or high. Story points 
 | US 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | Low | 1 |
 
 
-**Owner**
+# Owner
 | User Story Code | User Story Description | Risk Level | Story Points |
 | --- | --- | --- | --- |
 | US 02.01.01 | As a campsite owner, I want to register my campsite with the app. | Low | 3 |
