@@ -45,3 +45,6 @@ We assigned each user story a risk level from low, medium or high. Story points 
 | US 02.10.02 | As a campsite owner, I want to view a list of all notifications I have sent.| Low | 2 |
 | US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation.| Low | 2 |
 | US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite.| High | 6  |
+
+
+# Entrant
