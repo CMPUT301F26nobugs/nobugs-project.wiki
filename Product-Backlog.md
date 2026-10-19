@@ -1,6 +1,6 @@
 This page contains all of the user stories, categorized by actors, and each sorted by highest risk level and story points. 
 
-We assigned each user story a risk level from low, medium or high. Story points are assigned based on a scale from 1-7 based on an *please fill*
+We assigned each user story a risk level from low, medium or high. Story points are assigned based on a scale from 1-7 based on the relative effort, complexity, and uncertainty involved in completing each user story.
 
 # Entrant
 | User Story Code | User Story Description | Risk Level | Story Points |
