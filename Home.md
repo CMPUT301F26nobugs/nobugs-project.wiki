@@ -11,7 +11,9 @@
 | Avishek Dangol | dangol| 
 
 ### Project Part 1:
-- [Github Repo](https://github.com/CMPUT301F26nobugs/nobugs-project.git)
+- [Github Repo](https://github.com/CMPUT301F26nobugs/nobugs-project.git)  
+  - [Team File]()  
+  - [License File]()
 
 ### Project Part 2 Deliverables: 
 - [Product Backlog](Product-Backlog)
