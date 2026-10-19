@@ -13,7 +13,7 @@
 ### Project Part 1:
 - [Github Repo](https://github.com/CMPUT301F26nobugs/nobugs-project.git)  
   - [Team File](https://github.com/CMPUT301F26nobugs/nobugs-project/blob/main/doc/team.txt)  
-  - [License File]()
+  - [License File](https://github.com/CMPUT301F26nobugs/nobugs-project/blob/main/LICENSE.md)
 
 ### Project Part 2 Deliverables: 
 - [Product Backlog](Product-Backlog)
