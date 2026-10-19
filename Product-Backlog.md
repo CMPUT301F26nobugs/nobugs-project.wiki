@@ -3,8 +3,8 @@ This page contains all of the user stories, categorized by actors, and each sort
 We assigned each user story a risk level from low, medium or high. Story points are assigned based on a scale from 1-7 based on the relative effort, complexity, and uncertainty involved in completing each user story.
 
 # Entrant
-| User Story Code | User Story Description | Risk Level | Story Points |
-| --- | --- | --- | --- |
+| User Story Code | User Story Description | Risk Level | Story Points | Half-way Checkpoint? |
+| --- | --- | --- | --- | --- |
 | US 01.01.01 | As an entrant, I want to search for campsites. | Low | 2 |
 | US 01.01.02 | As an entrant, I want to filter campsites by location, date, and number of guests. | Medium | 3 |
 | US 01.01.03 | As an entrant, I want to see a list of campsites based on my filters. | Low | 2 |
@@ -33,8 +33,8 @@ We assigned each user story a risk level from low, medium or high. Story points 
 | US 01.13.01 | As an entrant, I want to give a rating for a campsite. | Medium | 4 |
 
 # Owner
-| User Story Code | User Story Description | Risk Level | Story Points |
-| --- | --- | --- | --- |
+| User Story Code | User Story Description | Risk Level | Story Points | Half-way Checkpoint? |
+| --- | --- | --- | --- | --- |
 | US 02.01.01 | As a campsite owner, I want to register my campsite with the app. | Low | 3 |
 | US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.| Medium | 5 |
 | US 02.01.03 | As a campsite owner, I want to update details about my campsite.| Low | 2 |
@@ -61,8 +61,8 @@ We assigned each user story a risk level from low, medium or high. Story points 
 | US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite.| High | 6  |
 
 # Admin
-| User Story Code | User Story Description | Risk Level | Story Points |
-| --- | --- | --- | --- |
+| User Story Code | User Story Description | Risk Level | Story Points | Half-way Checkpoint? |
+| --- | --- | --- | --- | --- |
 | US 03.01.01 | As an admin, I want to remove registered campsites. | High | 5 |
 | US 03.02.01 | As an admin, I want to remove profiles.| Low | 2 |
 | US 03.03.01 | As an admin, I want to remove images.| Low | 2 |
