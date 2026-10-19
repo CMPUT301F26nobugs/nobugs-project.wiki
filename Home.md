@@ -17,6 +17,9 @@
 
 ### Project Part 2 Deliverables: 
 - [Product Backlog](Product-Backlog)
+  - [Entrant](Entrant)
+  - [Owner](Owner)
+  - [Admin](Admin)
 - [CRC Cards](CRC-Cards)
 - [User Interface Mockups and Storyboard Sequences](Storyboard)
 - [Tool Use](Tool-Use)
