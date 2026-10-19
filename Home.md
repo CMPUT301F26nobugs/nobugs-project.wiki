@@ -12,7 +12,7 @@
 
 ### Project Part 1:
 - [Github Repo](https://github.com/CMPUT301F26nobugs/nobugs-project.git)  
-  - [Team File]()  
+  - [Team File](https://github.com/CMPUT301F26nobugs/nobugs-project/blob/main/doc/team.txt)  
   - [License File]()
 
 ### Project Part 2 Deliverables: 
