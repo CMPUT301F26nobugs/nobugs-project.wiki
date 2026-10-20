@@ -1,3 +1,6 @@
+### Sign-up Page for App
+<img width="349" height="554" alt="Screenshot 2026-10-20 at 9 59 41 AM" src="https://github.com/user-attachments/assets/496d54fe-5a0c-4d7b-9d29-57c9398abcf9" />
+
 ### Navigation Bars for Entrant, Owner, Admin
 <img max-width="100%" height="auto" alt="DasCamp_2026-10-20_05-14-21" src="https://github.com/user-attachments/assets/7d9ce0f3-7d06-4581-bac5-92a35c5a9974" />
 <img max-width="100%" height="auto" alt="DasCamp_2026-10-20_05-12-50" src="https://github.com/user-attachments/assets/86613dc2-539e-4679-a1ae-eb03c2da0e06" />
