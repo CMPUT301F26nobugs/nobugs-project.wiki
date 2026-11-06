@@ -25,4 +25,5 @@
 - [User Interface Mockups and Storyboard Sequence](Storyboard-Halfway-Checkpoint)
 - [Sprint Planning and Reviews](Sprint-Planning-and-Reviews)
 - [Kotlin Documentation](https://cmput301f26nobugs.github.io/nobugs-project/)
+- [UML Diagram](UML-Diagram)
 ### Project Part 4 Deliverables: 
