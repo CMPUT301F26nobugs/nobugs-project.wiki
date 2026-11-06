@@ -1,3 +1,5 @@
+Our current UI design will closely align with our original storyboard, we have left many elements unchanged.
+
 ### Sign-up Page for App
 <img width="349" height="554" alt="Screenshot 2026-10-20 at 9 59 41 AM" src="https://github.com/user-attachments/assets/496d54fe-5a0c-4d7b-9d29-57c9398abcf9" />
 
