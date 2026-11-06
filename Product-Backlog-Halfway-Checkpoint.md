@@ -24,11 +24,11 @@ We assigned each user story a risk level from low, medium or high. Story points 
 | US 01.06.02 | As an entrant, I want to view a list of my past reservations. | Low | 3 | Y |✅|
 | US 01.07.01 | As an entrant, I want to cancel my campsite reservation. | Medium | 4 | Y |✅|
 | US 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. | Medium | 4 | N |
-| US 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | Low | 3 | Y |
+| US 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | Low | 3 | Y |✅|
 | US 01.08.01 | As an entrant, I want to delete my profile. | Low | 3 | N |
 | US 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | High | 7 | N |
 | US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | Low | 2 | N |
-| US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | Low | 1 | Y |
+| US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | Low | 1 | Y |✅|
 | US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | Medium | 5 | N |
 | US 01.13.01 | As an entrant, I want to give a rating for a campsite. | Medium | 4 | N |
 
