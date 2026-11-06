@@ -21,4 +21,7 @@
 - [User Interface Mockups and Storyboard Sequences](Storyboard)
 - [Tool Use](Tool-Use)
 ### Project Part 3 Deliverables:
+- [Product Backlog Halfway Checkpoint](Product-Backlog-Halfway-Checkpoint)
+- [User Interface Mockups and Storyboard Sequence](Storyboard-Halfway-Checkpoint)
+- [Sprint Planning and Reviews](Sprint-Planning-and-Reviews)
 ### Project Part 4 Deliverables: 
