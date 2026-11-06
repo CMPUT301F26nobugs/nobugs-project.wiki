@@ -24,5 +24,5 @@
 - [Product Backlog Halfway Checkpoint](Product-Backlog-Halfway-Checkpoint)
 - [User Interface Mockups and Storyboard Sequence](Storyboard-Halfway-Checkpoint)
 - [Sprint Planning and Reviews](Sprint-Planning-and-Reviews)
-- [Kotlin Documentation](http://localhost:63342/DasCamp/build/dokka/html/index.html)
+- [Kotlin Documentation](https://cmput301f26nobugs.github.io/nobugs-project/)
 ### Project Part 4 Deliverables: 
