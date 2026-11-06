@@ -1,7 +1,8 @@
 Our current UI design will closely align with our original storyboard, we have left many elements unchanged.
 
 ### Sign-up Page for App
-<img width="349" height="554" alt="Screenshot 2026-10-20 at 9 59 41 AM" src="https://github.com/user-attachments/assets/496d54fe-5a0c-4d7b-9d29-57c9398abcf9" />
+<img width="349" height="554" alt="WhatsApp Image 2026-11-06 at 14 10 42" src="https://github.com/user-attachments/assets/9dad8ac7-b95c-4256-81ff-1507cd0a89b6" />
+
 
 ### Navigation Bars for Entrant, Owner, Admin
 <img max-width="100%" height="auto" alt="DasCamp_2026-10-20_05-14-21" src="https://github.com/user-attachments/assets/7d9ce0f3-7d06-4581-bac5-92a35c5a9974" />
