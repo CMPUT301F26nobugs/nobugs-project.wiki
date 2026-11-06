@@ -9,13 +9,13 @@ We assigned each user story a risk level from low, medium or high. Story points 
 | US 01.01.02 | As an entrant, I want to filter campsites by location, date, and number of guests. | Medium | 3 | Y | ✅|
 | US 01.01.03 | As an entrant, I want to see a list of campsites based on my filters. | Low | 2 | Y |✅|
 | US 01.01.04 | As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating. | Low | 1 | Y |✅|
-| US 01.01.05 | As an entrant, I want to see details of a campsite. | Low | 3 | Y |
+| US 01.01.05 | As an entrant, I want to see details of a campsite. | Low | 3 | Y |✅|
 | US 01.01.06 | As an entrant, I want to join an active lottery from the campsite details screen. | Medium | 4 | Y |
 | US 01.02.01 | As an entrant, I want to join the waiting list for a campsite lottery. | Medium | 4 | Y |
 | US 01.02.02 | As an entrant, I want to leave the waiting list for a campsite lottery. | Low | 3 | Y |
 | US 01.03.01 | As an entrant, I want to receive a notification when I win the campsite lottery. | High | 3 | Y |
 | US 01.03.02 | As an entrant, I want to receive a notification when I lose the campsite lottery. | Medium | 3 | Y |
-| US 01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. | Medium | 4 | Y |
+| US 01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. | Medium | 4 | Y |✅|
 | US 01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. | High | 6 | N |
 | US 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me. | Medium | 4 | Y |✅|
 | US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | Low | 3 | Y |
@@ -35,21 +35,21 @@ We assigned each user story a risk level from low, medium or high. Story points 
 # Owner
 | User Story Code | User Story Description | Risk Level | Story Points | Half-way Checkpoint? |
 | --- | --- | --- | --- | --- |
-| US 02.01.01 | As a campsite owner, I want to register my campsite with the app. | Low | 3 | Y |
-| US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.| Medium | 5 | Y |
-| US 02.01.03 | As a campsite owner, I want to update details about my campsite.| Low | 2 | Y |
-| US 02.01.04 | As a campsite owner, I want to view details of my campsite.| Low | 1 | Y |
+| US 02.01.01 | As a campsite owner, I want to register my campsite with the app. | Low | 3 | Y |✅|
+| US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.| Medium | 5 | Y |✅|
+| US 02.01.03 | As a campsite owner, I want to update details about my campsite.| Low | 2 | Y |✅|
+| US 02.01.04 | As a campsite owner, I want to view details of my campsite.| Low | 1 | Y |✅|
 | US 02.02.01 | As a campsite owner, I want the system to generate a unique QR code that links to the campsite details.| Medium | 4 | N |
 | US 02.03.01 | As a campsite owner, I want to view a list of my campsites.| Low | 2 | Y |✅|
 | US 02.04.01 | As a campsite owner, I want to list my campsite in a lottery for a certain period.| Medium | 4 | Y |
 | US 02.04.02 | As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period.| High | 5 | N |
-| US 02.04.03 | As a campsite owner, I want to set a registration period.| Low | 2 | Y |
-| US 02.04.04 | As a campsite owner, I want to set a booking period. | Low | 2 | Y |
+| US 02.04.03 | As a campsite owner, I want to set a registration period.| Low | 2 | Y |✅|
+| US 02.04.04 | As a campsite owner, I want to set a booking period. | Low | 2 | Y |✅|
 | US 02.04.05 | As a campsite owner, I want to set the number of lottery winners. | Low | 2 | Y |
 | US 02.04.06 | As a campsite owner, I want to update my campsite lottery listing.| Low | 3 | Y |
 | US 02.04.07 | As a campsite owner, I want to optionally set a capacity for my lottery waitlist.| Low | 2 | N |
 | US 02.05.01 | As a campsite owner, I want the system to automatically draw winners after the registration period ends.| High | 7 | Y |
-| US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite.| Medium | 4 | Y |
+| US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite.| Medium | 4 | Y |✅|
 | US 02.07.01 | As a campsite owner, I want to view a list of active reservations.| Low | 2 | Y |
 | US 02.07.02 | As a campsite owner, I want to view a list of past reservations.| Low | 2 | Y |
 | US 02.07.03 | As a campsite owner, I want to view a list of cancelled reservations.| Low | 2 | Y |
@@ -57,7 +57,7 @@ We assigned each user story a risk level from low, medium or high. Story points 
 | US 02.09.01 | As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery. | Low | 2 | Y |
 | US 02.10.01 | As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery. | High | 5 | N |
 | US 02.10.02 | As a campsite owner, I want to view a list of all notifications I have sent.| Low | 2 | N |
-| US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation.| Low | 2 | Y |
+| US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation.| Low | 2 | Y |✅|
 | US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite.| High | 6  | N |
 
 # Admin
