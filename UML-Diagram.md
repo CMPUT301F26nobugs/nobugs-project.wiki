@@ -1,2 +1,3 @@
 ### UML Diagram
-<img width="100%" height="auto" alt="UML drawio" src="https://github.com/user-attachments/assets/d7ebde6d-f751-4ac5-86c5-deb5fd848cb9" />
+We only inclulde User Stories that are marked 'Y' for the halfway checkpoint. 
+<img width="100%" height="auto" alt="UMLDiagram drawio" src="https://github.com/user-attachments/assets/e57a5f5a-7308-4921-8020-997859db92e7" />
