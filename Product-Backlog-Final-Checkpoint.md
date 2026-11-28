@@ -27,5 +27,3 @@ US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | Low
 US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | Low | 1 | Y | ✅ | TBD
 US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | Medium | 5 | N | ✅ | TBD
 US 01.13.01 | As an entrant, I want to give a rating for a campsite. | Medium | 4 | N | ✅ | TBD
-
-</div>
