@@ -20,10 +20,17 @@
 - [CRC Cards](CRC-Cards)
 - [User Interface Mockups and Storyboard Sequences](Storyboard)
 - [Tool Use](Tool-Use)
+
 ### Project Part 3 Deliverables:
 - [Product Backlog Halfway Checkpoint](Product-Backlog-Halfway-Checkpoint)
 - [User Interface Mockups and Storyboard Sequence](Storyboard-Halfway-Checkpoint)
 - [Sprint Planning and Reviews](Sprint-Planning-and-Reviews)
 - [Kotlin Documentation](https://cmput301f26nobugs.github.io/nobugs-project/)
 - [UML Diagram](UML-Diagram)
+
 ### Project Part 4 Deliverables: 
+- [Product Backlog Final Checkpoint](Product-Backlog-Final-Checkpoint)
+- [User Interface Mockups and Storyboard Sequence](Storyboard-Final-Checkpoint)
+- [Sprint Planning and Reviews](Sprint-Planning-and-Reviews)
+- [Kotlin Documentation](https://cmput301f26nobugs.github.io/nobugs-project/)
+- [UML Diagram](UML-Diagram)
