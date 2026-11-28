@@ -12,3 +12,12 @@
 ### Project Part 3
 * [[Product Backlog Halfway Checkpoint]]
 * [[Storyboard Halfway Checkpoint]]
+* [Kotlin Documentation](https://cmput301f26nobugs.github.io/nobugs-project/)
+* [UML Diagram](UML-Diagram)
+
+### Project Part 4 Deliverables: 
+* [Product Backlog Final Checkpoint](Product-Backlog-Final-Checkpoint)
+* [User Interface Mockups and Storyboard Sequence](Storyboard-Final-Checkpoint)
+* [Sprint Planning and Reviews](Sprint-Planning-and-Reviews)
+* [Kotlin Documentation](https://cmput301f26nobugs.github.io/nobugs-project/)
+* [UML Diagram](UML-Diagram)
