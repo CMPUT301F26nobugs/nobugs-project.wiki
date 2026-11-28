@@ -1,0 +1,1 @@
+https://github.com/CMPUT301F26nobugs/nobugs-project.wiki.git
