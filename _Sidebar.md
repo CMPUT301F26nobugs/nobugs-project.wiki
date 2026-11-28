@@ -12,4 +12,3 @@
 ### Project Part 3
 * [[Product Backlog Halfway Checkpoint]]
 * [[Storyboard Halfway Checkpoint]]
-* [[Sprint Planning and Reviews]]
