@@ -8,8 +8,7 @@ User Story Code | User Story Description | Risk Level | Story Points | Half-way 
 US 01.01.01 | As an entrant, I want to search for campsites. | Low | 2 | Y | ✅ | Peter
 US 01.01.02 | As an entrant, I want to filter campsites by location, date, and number of guests. | Medium | 3 | Y | ✅ | Peter
 US 01.01.03 | As an entrant, I want to see a list of campsites based on my filters. | Low | 2 | Y | ✅ | Peter
-US 01.01.04 | As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating. | Low | 1 | Y | ✅ |  
-Peter
+US 01.01.04 | As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating. | Low | 1 | Y | ✅ | Kerem
 US 01.01.05 | As an entrant, I want to see details of a campsite. | Low | 3 | Y | ✅ | Kerem
 US 01.01.06 | As an entrant, I want to join an active lottery from the campsite details screen. | Medium | 4 | Y | ✅ | Joshua
 US 01.02.01 | As an entrant, I want to join the waiting list for a campsite lottery. | Medium | 4 | Y | ✅ | Joshua
