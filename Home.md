@@ -24,7 +24,6 @@
 ### Project Part 3 Deliverables:
 - [Product Backlog Halfway Checkpoint](Product-Backlog-Halfway-Checkpoint)
 - [User Interface Mockups and Storyboard Sequence](Storyboard-Halfway-Checkpoint)
-- [Sprint Planning and Reviews](Sprint-Planning-and-Reviews)
 - [Kotlin Documentation](https://cmput301f26nobugs.github.io/nobugs-project/)
 - [UML Diagram](UML-Diagram)
 
