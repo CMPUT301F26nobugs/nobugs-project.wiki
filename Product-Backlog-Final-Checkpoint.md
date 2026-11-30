@@ -30,7 +30,7 @@ US 01.08.02 | As an entrant, I want to add, update, or remove my profile image. 
 US 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | High | 7 | N | ✅ | Avishek
 US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | Low | 2 | N | ✅ | Peter
 US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | Low | 1 | Y | ✅ | Jessica
-US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | Medium | 5 | N | ✅ | Kerem
+US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | Medium | 5 | N | ✅ | Jessica
 US 01.13.01 | As an entrant, I want to give a rating for a campsite. | Medium | 4 | N | ✅ | Kerem
 US 01.13.02 | As an entrant, I want to post a review for a campsite. | Medium | 4 | N | ✅ | Avishek
 US 01.14.01 | As an entrant, I want to message the campsite owner for a reservation that I have. | Medium | 4 | N | ✅ | Avishek
