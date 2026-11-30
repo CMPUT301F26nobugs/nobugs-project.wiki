@@ -1,7 +1,8 @@
 Our final UI design will closely align with our final application.
 
+
 ### Sign-up Page for App
-<img max-width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/be567351-bdd2-433e-8e72-48c8671bd50c" />
+<img max-width="100%" height="auto" alt="DasCamp_2026-11-30_07-57-04" src="https://github.com/user-attachments/assets/a8423f4a-7941-4ef1-a0d7-4ca043557ded" />
 
 ### Navigation Bars for Entrant, Owner, Admin
 <img max-width="100%" height="auto" alt="DasCamp_2026-11-30_07-51-49" src="https://github.com/user-attachments/assets/eda350d1-6d6b-4b6f-a30f-3b87848b74fe" />
