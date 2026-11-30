@@ -31,4 +31,4 @@
 - [Product Backlog Final Checkpoint](Product-Backlog-Final-Checkpoint)
 - [User Interface Mockups and Storyboard Sequence](Storyboard-Final-Checkpoint)
 - [Kotlin Documentation](https://cmput301f26nobugs.github.io/nobugs-project/)
-- [UML diagram](<img width="5859" height="3600" alt="DasCamp_Final_UML" src="https://github.com/user-attachments/assets/d90c7f7f-fd75-4a59-833e-785779b79f50" />)
+- [UML Diagram]<img width="5859" height="3600" alt="DasCamp_Final_UML" src="https://github.com/user-attachments/assets/d90c7f7f-fd75-4a59-833e-785779b79f50" />
