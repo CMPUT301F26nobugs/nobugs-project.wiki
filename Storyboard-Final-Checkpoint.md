@@ -7,7 +7,7 @@ Our final UI design will closely align with our final application.
 ### Navigation Bars for Entrant, Owner, Admin
 <img max-width="100%" height="auto" alt="DasCamp_2026-11-30_07-51-49" src="https://github.com/user-attachments/assets/eda350d1-6d6b-4b6f-a30f-3b87848b74fe" />
 <img max-width="100%" height="auto" alt="DasCamp_2026-11-30_07-53-27" src="https://github.com/user-attachments/assets/bca0e77c-79d8-4497-a60e-9390ed40c7c3" />
-<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/cc5da0c7-10dd-4dd0-a70d-312bcd611d08" />
+<img max-width="100%" height="auto" alt="DasCamp_2026-11-30_22-53-19" src="https://github.com/user-attachments/assets/20def82e-9a08-47ec-9509-2c1c9fbd2ba5" />
 
 ### Entrant Storyboard
 <img max-width="100%" height="auto" alt="DasCamp_2026-11-30_07-51-39" src="https://github.com/user-attachments/assets/5dd05276-7e13-4b79-b25c-ee26be9e7676" />
