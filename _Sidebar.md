@@ -19,4 +19,5 @@
 * [Product Backlog Final Checkpoint](Product-Backlog-Final-Checkpoint)
 * [User Interface Mockups and Storyboard Sequence](Storyboard-Final-Checkpoint)
 * [Kotlin Documentation](https://cmput301f26nobugs.github.io/nobugs-project/)
-* [UML Diagram]()
+* [UML Diagram](UML-Diagram-Part-4)
+* [Demo Script](Demo-Script)
